@@ -1,0 +1,70 @@
+{
+ "clock": "bloodyarmors:luna",
+ "tracks": {
+  "minecraft:visual/sky_color": {
+   "modifier": "alpha_blend",
+   "keyframes": [
+    {
+     "ticks": 0,
+     "value": "#003d0306"
+    },
+    {
+     "ticks": 200,
+     "value": "#ff3d0306"
+    }
+   ]
+  },
+  "minecraft:visual/fog_color": {
+   "modifier": "alpha_blend",
+   "keyframes": [
+    {
+     "ticks": 0,
+     "value": "#002a0103"
+    },
+    {
+     "ticks": 200,
+     "value": "#f02a0103"
+    }
+   ]
+  },
+  "minecraft:visual/cloud_color": {
+   "modifier": "alpha_blend",
+   "keyframes": [
+    {
+     "ticks": 0,
+     "value": "#00450508"
+    },
+    {
+     "ticks": 200,
+     "value": "#e6450508"
+    }
+   ]
+  },
+  "minecraft:visual/sky_light_color": {
+   "modifier": "alpha_blend",
+   "keyframes": [
+    {
+     "ticks": 0,
+     "value": "#00ff2a2a"
+    },
+    {
+     "ticks": 200,
+     "value": "#b0ff2a2a"
+    }
+   ]
+  },
+  "minecraft:visual/sunrise_sunset_color": {
+   "modifier": "alpha_blend",
+   "keyframes": [
+    {
+     "ticks": 0,
+     "value": "#007a0000"
+    },
+    {
+     "ticks": 200,
+     "value": "#cc7a0000"
+    }
+   ]
+  }
+ }
+}

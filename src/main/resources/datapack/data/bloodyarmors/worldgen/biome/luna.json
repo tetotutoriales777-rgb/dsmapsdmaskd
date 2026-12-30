@@ -1,0 +1,30 @@
+{
+ "has_precipitation": true,
+ "temperature": 0.8,
+ "downfall": 0.4,
+ "attributes": {
+  "minecraft:visual/water_fog_color": "#2b0000",
+  "minecraft:visual/ambient_particles": [
+   {
+    "particle": {
+     "type": "minecraft:dust",
+     "color": [
+      0.55,
+      0.0,
+      0.0
+     ],
+     "scale": 1.0
+    },
+    "probability": 0.002
+   }
+  ]
+ },
+ "effects": {
+  "water_color": "#8a0303",
+  "grass_color": "#5a2a22",
+  "foliage_color": "#5c1d17",
+  "dry_foliage_color": "#4a1a12"
+ },
+ "carvers": [],
+ "features": []
+}

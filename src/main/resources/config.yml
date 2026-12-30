@@ -1,0 +1,30 @@
+# Mundo de la Luna Sangrienta (vacío = el primer mundo normal)
+mundo: ''
+luna:
+  cada-dias: 10
+  no-dejar-dormir: true
+muerte:
+  # borrar = el inventario desaparece para siempre | soltar = cae al suelo
+  modo: borrar
+enemigos:
+  cada-segundos: 3
+  por-jugador: 3
+  maximo-cerca: 35
+  # Luz de bloque máxima para que aparezcan (las bases iluminadas quedan a salvo)
+  luz-maxima: 7
+jefe:
+  # Probabilidad en cada ciclo de aparición (0.01 = 1%)
+  probabilidad: 0.01
+  maximo: 2
+  vida: 400
+  dano: 12
+drops:
+  # Probabilidad de que un enemigo suelte un Fragmento Sanguinario
+  fragmento: 0.08
+vampiro:
+  robo-por-pieza: 0.05
+  curacion-maxima-por-golpe: 4.0
+agua-roja:
+  activada: true
+  radio-chunks: 8
+  chunks-por-tick: 4

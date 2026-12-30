@@ -1,0 +1,9 @@
+name: BloodyAndArmors
+version: '1.0.0'
+main: envificy.bloody.BloodyPlugin
+bootstrapper: envificy.bloody.BloodyBootstrap
+api-version: '26.4'
+description: Bloody and Armors - Luna Sangrienta y armadura de vampiro
+permissions:
+  bloodyarmors.admin:
+    default: op
